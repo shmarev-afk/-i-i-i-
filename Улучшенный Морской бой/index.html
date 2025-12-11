@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Морской Бой</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Морской Бой</h1>
+
+        <div class="game-mode-selection">
+            <button id="singleplayer-btn">Одиночная игра</button>
+            <button id="hotseat-btn">Игра для двоих</button>
+        </div>
+
+        <div class="boards-wrapper">
+            <div class="board-container player-board-container">
+                <h2>Поле игрока</h2>
+                <div id="player-board" class="board"></div>
+                <div class="message player-message"></div>
+            </div>
+
+            <div class="board-container enemy-board-container">
+                <h2>Поле противника</h2>
+                <div id="enemy-board" class="board"></div>
+                <div class="message enemy-message"></div>
+            </div>
+        </div>
+
+        <!-- Блок для управления направлением -->
+        <div id="direction-controls" style="display: none; margin-top: 15px;">
+            <button id="rotate-ship-btn">Повернуть корабль</button>
+            <span style="margin-left: 15px;">Текущее направление: <span id="current-direction"></span></span>
+        </div>
+
+        <div class="controls">
+            <button id="start-game-btn" style="display: none;">Начать расстановку</button>
+            <button id="reset-game-btn" style="display: none;">Начать заново</button>
+        </div>
+
+        <div id="game-status" class="game-status"></div>
+    </div>
+
+    <script src="js/ship.js"></script>
+    <script src="js/board.js"></script>
+    <script src="js/ai.js"></script>
+    <script src="js/game.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

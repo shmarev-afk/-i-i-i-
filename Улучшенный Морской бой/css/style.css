@@ -1,0 +1,144 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding-top: 20px;
+}
+
+.game-container {
+    text-align: center;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2 {
+    color: #333;
+}
+
+.boards-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.board-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(10, 30px);
+    grid-template-rows: repeat(10, 30px);
+    width: 300px;
+    height: 300px;
+    border: 1px solid #ccc;
+    background-color: #e0ffff; /* Цвет моря */
+}
+
+.cell {
+    width: 30px;
+    height: 30px;
+    border: 1px solid #999;
+    background-color: #e0ffff;
+    box-sizing: border-box; /* Чтобы границы не увеличивали размер ячейки */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.cell.hit {
+    background-color: #ff4500; /* Красный для попадания */
+    color: white;
+}
+
+.cell.miss {
+    background-color: #32cd32; /* Зеленый для промаха */
+    color: white;
+}
+
+.cell.ship {
+    background-color: #4682b4; /* Синий для корабля */
+}
+
+.controls {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    margin: 0 10px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+#reset-game-btn {
+    background-color: #dc3545;
+}
+
+#reset-game-btn:hover {
+    background-color: #c82333;
+}
+
+.message {
+    margin-top: 10px;
+    font-weight: bold;
+    min-height: 20px; /* Чтобы сообщения не дергали макет */
+}
+
+.player-message {
+    color: #007bff;
+}
+
+.enemy-message {
+    color: #dc3545;
+}
+
+.game-status {
+    margin-top: 15px;
+    font-size: 1.2em;
+    color: #28a745;
+    font-weight: bold;
+}
+.game-mode-selection {
+    margin: 20px 0;
+}
+
+.game-mode-selection button {
+    margin: 0 10px;
+    padding: 12px 24px;
+    font-size: 16px;
+    background-color: #28a745;
+}
+
+.game-mode-selection button:hover {
+    background-color: #218838;
+}
+
+.game-mode-selection button:last-child {
+    background-color: #007bff;
+}
+
+.game-mode-selection button:last-child:hover {
+    background-color: #0056b3;
+}
